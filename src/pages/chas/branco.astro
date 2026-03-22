@@ -1,0 +1,40 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+---
+
+<MainLayout title="Chá Branco" description="Chás brancos delicados e refinados.">
+  <section class="page-section">
+    <h1 class="section-title">Chá Branco</h1>
+    <p class="section-text">
+      O chá branco é o menos processado de todos os tipos de chá. Colhido ainda jovem,
+      com os brotos cobertos por finos pelos prateados, oferece um sabor sutil, adocicado
+      e floral. É considerado uma das formas mais puras e delicadas de apreciar o chá.
+    </p>
+  </section>
+
+  <div class="product-grid">
+    <p class="section-text" style="text-align: center; width: 100%; padding: 40px 0;">
+      Novos produtos em breve.
+    </p>
+  </div>
+
+  <a href="/chas" class="back-link">&larr; Todos os chás</a>
+</MainLayout>
+
+<style>
+  .page-section {
+    padding: 40px 0 30px;
+  }
+
+  .back-link {
+    display: inline-block;
+    margin: 30px 0;
+    color: var(--color-plum);
+    font-size: 0.875rem;
+    transition: color var(--transition-default);
+  }
+
+  .back-link:hover {
+    color: var(--color-sage-green);
+  }
+</style>

@@ -1,0 +1,109 @@
+---
+---
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <ul>
+        <li><a href="/chas">Chás</a></li>
+        <li><a href="/ervas-e-especiarias">Ervas e especiarias</a></li>
+        <li><a href="/receitas">Receitas</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <ul>
+        <li><a href="/sobre-nos">Sobre nós</a></li>
+        <li><a href="#">Perguntas Frequentes</a></li>
+        <li><a href="#">Política de troca</a></li>
+        <li><a href="#">Contato</a></li>
+        <li><a href="#">Política de privacidade</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <ul>
+        <li><a href="/chas/branco">Branco</a></li>
+        <li><a href="/chas/preto">Preto</a></li>
+        <li><a href="/chas/verde">Verde</a></li>
+        <li><a href="/chas/oolong">Oolong</a></li>
+        <li><a href="/chas/herbal">Herbal</a></li>
+        <li><a href="/blog">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; {new Date().getFullYear()} Tea Garden — Chás, ervas e especiarias.</p>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: var(--color-bg-light);
+    font: 14px var(--font-primary);
+    font-weight: 400;
+    color: var(--color-plum);
+    line-height: var(--line-height);
+    padding: 60px 0 0;
+    margin-top: auto;
+  }
+
+  .footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 0 110px;
+    padding: 0 30px;
+    min-height: 250px;
+  }
+
+  .footer-col {
+    flex: 1 1 30%;
+    padding-left: 30px;
+  }
+
+  .footer-col ul {
+    margin: 40px 0 15px;
+    text-align: right;
+  }
+
+  .footer-col li {
+    margin: 4px 0;
+  }
+
+  .footer-col a {
+    color: var(--color-plum);
+    text-decoration: none;
+    transition: color var(--transition-default);
+  }
+
+  .footer-col a:hover {
+    color: var(--color-deep-purple);
+  }
+
+  .footer-bottom {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid var(--color-border);
+    font-size: 0.85rem;
+    color: var(--color-dark-purple);
+  }
+
+  @media (max-width: 768px) {
+    .footer-inner {
+      margin: 0 16px;
+      padding: 0;
+      flex-direction: column;
+      gap: 0;
+      min-height: auto;
+    }
+
+    .footer-col {
+      padding-left: 0;
+    }
+
+    .footer-col ul {
+      text-align: center;
+      margin: 20px 0;
+    }
+  }
+</style>

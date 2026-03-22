@@ -1,0 +1,61 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+---
+
+<MainLayout title="Sobre nós" description="Conheça a Tea Garden — nossa história, missão e equipe.">
+  <section class="page-section">
+    <h1 class="section-title">Sobre a Tea Garden</h1>
+    <p class="section-text">
+      A Tea Garden nasceu da paixão por chás e da vontade de compartilhar esse universo
+      com mais pessoas. Acreditamos que o chá é mais do que uma bebida — é uma forma
+      de conexão, cuidado e descoberta.
+    </p>
+  </section>
+
+  <section id="historia" class="subsection">
+    <h2 class="subsection-title">Nossa História</h2>
+    <p class="section-text">
+      Tudo começou com a curiosidade por sabores e tradições de diferentes culturas.
+      Ao perceber que o Brasil, apesar de sua riqueza em ervas e especiarias, ainda
+      tem muito a descobrir sobre o mundo dos chás, decidimos criar um espaço
+      que unisse qualidade, conhecimento e acessibilidade.
+    </p>
+  </section>
+
+  <section id="missao" class="subsection">
+    <h2 class="subsection-title">Missão</h2>
+    <p class="section-text">
+      Tornar o universo dos chás acessível e fascinante para todos, oferecendo
+      produtos de qualidade com informação clara e honesta sobre origem,
+      preparo e benefícios.
+    </p>
+  </section>
+
+  <section id="equipe" class="subsection">
+    <h2 class="subsection-title">Equipe</h2>
+    <p class="section-text">
+      Somos um casal apaixonado por chás, ervas e especiarias. Cada produto que
+      selecionamos passa pelo nosso crivo pessoal — só oferecemos o que nós mesmos
+      apreciaríamos servir.
+    </p>
+  </section>
+</MainLayout>
+
+<style>
+  .page-section {
+    padding: 40px 0 20px;
+  }
+
+  .subsection {
+    padding: 30px 0;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .subsection-title {
+    font-family: var(--font-primary);
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--color-heading);
+    margin-bottom: 1rem;
+  }
+</style>

@@ -1,0 +1,78 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import CanelaDoСeilaoCard from '../produtos/canela-do-ceilao/_Card';
+---
+
+<MainLayout title="Ervas e Especiarias" description="Ervas aromáticas, medicinais e especiarias selecionadas.">
+  <section class="page-section">
+    <h1 class="section-title">Ervas e Especiarias</h1>
+    <p class="section-text">
+      Além dos chás tradicionais, oferecemos uma seleção de ervas e especiarias que complementam
+      e enriquecem o universo das infusões. De ervas aromáticas e medicinais a especiarias
+      raras, cada produto é escolhido pela qualidade e procedência.
+    </p>
+  </section>
+
+  <nav class="category-nav" id="categorias">
+    <a href="#aromaticas" class="category-link">Aromáticas e culinárias</a>
+    <a href="#medicinais" class="category-link">Medicinais</a>
+    <a href="#pimentas" class="category-link">Pimentas</a>
+    <a href="#doces" class="category-link">Para doces e sobremesas</a>
+  </nav>
+
+  <section id="aromaticas" class="subsection">
+    <h2 class="subsection-title">Ervas aromáticas e culinárias</h2>
+    <p class="section-text">Ervas frescas e secas para elevar seus pratos e infusões.</p>
+  </section>
+
+  <section id="doces" class="subsection">
+    <h2 class="subsection-title">Para doces, chás e sobremesas</h2>
+    <div class="product-grid">
+      <CanelaDoСeilaoCard client:visible />
+    </div>
+  </section>
+</MainLayout>
+
+<style>
+  .page-section {
+    padding: 40px 0 20px;
+  }
+
+  .category-nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 16px 0 30px;
+    border-bottom: 1px solid var(--color-border);
+    margin-bottom: 30px;
+  }
+
+  .category-link {
+    padding: 8px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    font-family: var(--font-primary);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-deep-purple);
+    transition: all var(--transition-default);
+  }
+
+  .category-link:hover {
+    background-color: var(--color-deep-purple);
+    color: var(--color-white);
+    border-color: var(--color-deep-purple);
+  }
+
+  .subsection {
+    padding: 30px 0;
+  }
+
+  .subsection-title {
+    font-family: var(--font-primary);
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--color-heading);
+    margin-bottom: 1rem;
+  }
+</style>

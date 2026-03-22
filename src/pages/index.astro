@@ -1,0 +1,70 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import ChaVerdeSenchaCard from './produtos/cha-verde-sencha/_Card';
+import ChaPretoAssamCard from './produtos/cha-preto-assam/_Card';
+import CamomilaOrganicaCard from './produtos/camomila-organica/_Card';
+import CanelaDoСeilaoCard from './produtos/canela-do-ceilao/_Card';
+import BlendChaiEspeciariasCard from './produtos/blend-chai-especiarias/_Card';
+import MatchaCeremonialCard from './produtos/matcha-ceremonial/_Card';
+---
+
+<MainLayout title="Início" description="Tea Garden — Chás, ervas e especiarias cuidadosamente selecionados para quem busca qualidade e sabor autêntico.">
+  <section class="hero-section">
+    <h1 class="section-title">Descubra o mundo dos chás</h1>
+    <p class="section-text">
+      Na Tea Garden, acreditamos que um bom chá é uma porta de entrada para um universo
+      de sabores, aromas e tradições. Selecionamos com cuidado cada folha, erva e especiaria
+      para oferecer a você uma experiência autêntica e memorável.
+    </p>
+  </section>
+
+  <section class="products-section">
+    <h2 class="section-title" style="font-size: 1.6rem;">Destaques</h2>
+    <div class="product-grid">
+      <ChaVerdeSenchaCard client:visible />
+      <ChaPretoAssamCard client:visible />
+      <CamomilaOrganicaCard client:visible />
+      <BlendChaiEspeciariasCard client:visible />
+      <MatchaCeremonialCard client:visible />
+      <CanelaDoСeilaoCard client:visible />
+    </div>
+    <div class="cta-area">
+      <a href="/chas" class="cta-button">Veja todos os chás</a>
+    </div>
+  </section>
+</MainLayout>
+
+<style>
+  .hero-section {
+    padding: 40px 0 30px;
+  }
+
+  .products-section {
+    padding: 20px 0 40px;
+  }
+
+  .cta-area {
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+  }
+
+  .cta-button {
+    display: inline-block;
+    padding: 12px 32px;
+    background-color: var(--color-deep-purple);
+    color: var(--color-white);
+    font-family: var(--font-primary);
+    font-weight: 600;
+    font-size: 0.875rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: var(--radius-xs);
+    transition: background-color var(--transition-default);
+    text-decoration: none;
+  }
+
+  .cta-button:hover {
+    background-color: var(--color-sage-green);
+  }
+</style>

@@ -1,0 +1,66 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import ChaVerdeSenchaCard from '../produtos/cha-verde-sencha/_Card';
+import ChaPretoAssamCard from '../produtos/cha-preto-assam/_Card';
+import CamomilaOrganicaCard from '../produtos/camomila-organica/_Card';
+import BlendChaiEspeciariasCard from '../produtos/blend-chai-especiarias/_Card';
+import MatchaCeremonialCard from '../produtos/matcha-ceremonial/_Card';
+---
+
+<MainLayout title="Chás" description="Explore nossa seleção de chás verdes, pretos, herbais, oolong e brancos.">
+  <section class="page-section">
+    <h1 class="section-title">Chás</h1>
+    <p class="section-text">
+      Explore nossa seleção de chás cuidadosamente escolhidos de diferentes regiões produtoras do mundo.
+      De chás verdes japoneses a pretos indianos, cada variedade oferece uma viagem sensorial única.
+    </p>
+  </section>
+
+  <nav class="category-nav">
+    <a href="/chas/verde" class="category-link">Verde</a>
+    <a href="/chas/preto" class="category-link">Preto</a>
+    <a href="/chas/herbal" class="category-link">Herbal</a>
+    <a href="/chas/oolong" class="category-link">Oolong</a>
+    <a href="/chas/branco" class="category-link">Branco</a>
+  </nav>
+
+  <div class="product-grid">
+    <ChaVerdeSenchaCard client:visible />
+    <ChaPretoAssamCard client:visible />
+    <CamomilaOrganicaCard client:visible />
+    <BlendChaiEspeciariasCard client:visible />
+    <MatchaCeremonialCard client:visible />
+  </div>
+</MainLayout>
+
+<style>
+  .page-section {
+    padding: 40px 0 20px;
+  }
+
+  .category-nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 16px 0 30px;
+    border-bottom: 1px solid var(--color-border);
+    margin-bottom: 30px;
+  }
+
+  .category-link {
+    padding: 8px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    font-family: var(--font-primary);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-deep-purple);
+    transition: all var(--transition-default);
+  }
+
+  .category-link:hover {
+    background-color: var(--color-deep-purple);
+    color: var(--color-white);
+    border-color: var(--color-deep-purple);
+  }
+</style>

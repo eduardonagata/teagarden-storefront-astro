@@ -1,0 +1,32 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = 'Tea Garden — Chás, ervas e especiarias selecionados com cuidado.' } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content={description} />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>{title} | Tea Garden</title>
+</head>
+<body>
+  <div class="site-shell">
+    <Header client:load />
+    <main class="site-content">
+      <slot />
+    </main>
+    <Footer />
+  </div>
+</body>
+</html>

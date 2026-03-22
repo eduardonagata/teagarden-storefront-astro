@@ -1,0 +1,113 @@
+---
+import MainLayout from '../../../layouts/MainLayout.astro';
+---
+
+<MainLayout title="Chá Preto Assam TGFOP">
+  <article class="product-detail">
+    <div class="product-hero">
+      <img src="/images/tea-garden-001.webp" alt="Chá Preto Assam TGFOP" />
+    </div>
+    <div class="product-info">
+      <h1 class="section-title">Chá Preto Assam TGFOP</h1>
+      <p class="product-price">R$ 38,50</p>
+      <p class="section-text">
+        Encorpado e maltado, este Assam de folhas inteiras oferece uma infusão robusta e reconfortante.
+        A classificação TGFOP (Tippy Golden Flowery Orange Pekoe) indica folhas jovens com pontas douradas,
+        garantindo qualidade superior e um sabor rico com notas de mel e malte.
+      </p>
+      <div class="product-details-grid">
+        <div class="detail-item">
+          <strong>Origem:</strong> Assam, Índia
+        </div>
+        <div class="detail-item">
+          <strong>Tipo:</strong> Chá Preto
+        </div>
+        <div class="detail-item">
+          <strong>Temperatura:</strong> 95-100°C
+        </div>
+        <div class="detail-item">
+          <strong>Tempo de infusão:</strong> 3-5 minutos
+        </div>
+        <div class="detail-item">
+          <strong>Peso:</strong> 100g
+        </div>
+      </div>
+      <a href="/chas/preto" class="back-link">&larr; Voltar para Chás Pretos</a>
+    </div>
+  </article>
+</MainLayout>
+
+<style>
+  .product-detail {
+    display: flex;
+    gap: 40px;
+    padding: 40px 0;
+  }
+
+  .product-hero {
+    flex: 0 0 400px;
+  }
+
+  .product-hero img {
+    width: 100%;
+    border-radius: 2px;
+    object-fit: cover;
+  }
+
+  .product-info {
+    flex: 1;
+  }
+
+  .product-price {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-dark-purple);
+    margin: 0 0 1.5rem;
+  }
+
+  .product-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: var(--color-bg-light);
+    border-radius: var(--radius-xs);
+  }
+
+  .detail-item {
+    font-size: 0.875rem;
+    color: var(--color-body);
+  }
+
+  .detail-item strong {
+    color: var(--color-heading);
+  }
+
+  .back-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--color-plum);
+    font-size: 0.875rem;
+    transition: color var(--transition-default);
+  }
+
+  .back-link:hover {
+    color: var(--color-sage-green);
+  }
+
+  @media (max-width: 768px) {
+    .product-detail {
+      flex-direction: column;
+      padding: 20px 0;
+    }
+
+    .product-hero {
+      flex: none;
+    }
+
+    .product-details-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

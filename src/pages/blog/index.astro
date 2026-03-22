@@ -1,0 +1,126 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+---
+
+<MainLayout title="Blog" description="Dicas, histórias e saúde — o blog da Tea Garden.">
+  <section class="page-section">
+    <h1 class="section-title">Blog</h1>
+    <p class="section-text">
+      Um espaço para compartilhar conhecimento, histórias e curiosidades sobre o universo
+      dos chás, ervas e especiarias.
+    </p>
+  </section>
+
+  <nav class="category-nav">
+    <a href="#dicas" class="category-link">Dicas</a>
+    <a href="#historias" class="category-link">Histórias</a>
+    <a href="#saude" class="category-link">Saúde</a>
+  </nav>
+
+  <section id="dicas" class="subsection">
+    <h2 class="subsection-title">Dicas</h2>
+    <article class="blog-card">
+      <h3>Como preparar o chá verde perfeito</h3>
+      <time class="blog-date">20 de março de 2026</time>
+      <p class="section-text">
+        A temperatura da água é o segredo mais importante no preparo do chá verde.
+        Água fervente queima as folhas e produz amargor. O ideal é entre 70°C e 80°C,
+        com infusão de 1 a 2 minutos. Menos é mais: folhas de qualidade revelam
+        seu melhor sabor em infusões curtas.
+      </p>
+    </article>
+  </section>
+
+  <section id="historias" class="subsection">
+    <h2 class="subsection-title">Histórias</h2>
+    <article class="blog-card">
+      <h3>A origem do Matcha: de Kyoto para o mundo</h3>
+      <time class="blog-date">15 de março de 2026</time>
+      <p class="section-text">
+        Há mais de 800 anos, monges budistas trouxeram da China a técnica de moer chá em pó fino.
+        Em Uji, região de Kyoto, encontraram o terroir perfeito. Hoje, o matcha de Uji é
+        reconhecido mundialmente como o padrão de qualidade para esta forma única de apreciar chá.
+      </p>
+    </article>
+  </section>
+
+  <section id="saude" class="subsection">
+    <h2 class="subsection-title">Saúde</h2>
+    <article class="blog-card">
+      <h3>Chá e bem-estar: o que a ciência diz</h3>
+      <time class="blog-date">10 de março de 2026</time>
+      <p class="section-text">
+        Estudos recentes confirmam o que tradições milenares já sabiam: o consumo regular
+        de chá está associado a benefícios cardiovasculares, cognitivos e anti-inflamatórios.
+        A L-teanina, presente especialmente nos chás verdes, promove relaxamento sem sonolência.
+      </p>
+    </article>
+  </section>
+</MainLayout>
+
+<style>
+  .page-section {
+    padding: 40px 0 20px;
+  }
+
+  .category-nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 16px 0 30px;
+    border-bottom: 1px solid var(--color-border);
+    margin-bottom: 30px;
+  }
+
+  .category-link {
+    padding: 8px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    font-family: var(--font-primary);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-deep-purple);
+    transition: all var(--transition-default);
+  }
+
+  .category-link:hover {
+    background-color: var(--color-deep-purple);
+    color: var(--color-white);
+    border-color: var(--color-deep-purple);
+  }
+
+  .subsection {
+    padding: 30px 0;
+  }
+
+  .subsection-title {
+    font-family: var(--font-primary);
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--color-heading);
+    margin-bottom: 1rem;
+  }
+
+  .blog-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    padding: 24px;
+    margin-bottom: 16px;
+  }
+
+  .blog-card h3 {
+    font-family: var(--font-primary);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-heading);
+    margin: 0 0 6px;
+  }
+
+  .blog-date {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--color-plum);
+    margin-bottom: 12px;
+  }
+</style>

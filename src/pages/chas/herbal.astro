@@ -1,0 +1,39 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import CamomilaOrganicaCard from '../produtos/camomila-organica/_Card';
+---
+
+<MainLayout title="Chá Herbal" description="Infusões herbais naturais — Camomila, Erva-doce e mais.">
+  <section class="page-section">
+    <h1 class="section-title">Chá Herbal</h1>
+    <p class="section-text">
+      As infusões herbais são naturalmente livres de cafeína e oferecem uma diversidade incrível
+      de sabores e propriedades. Da camomila relaxante ao hibisco energizante, cada erva
+      conta uma história e oferece benefícios únicos.
+    </p>
+  </section>
+
+  <div class="product-grid">
+    <CamomilaOrganicaCard client:visible />
+  </div>
+
+  <a href="/chas" class="back-link">&larr; Todos os chás</a>
+</MainLayout>
+
+<style>
+  .page-section {
+    padding: 40px 0 30px;
+  }
+
+  .back-link {
+    display: inline-block;
+    margin: 30px 0;
+    color: var(--color-plum);
+    font-size: 0.875rem;
+    transition: color var(--transition-default);
+  }
+
+  .back-link:hover {
+    color: var(--color-sage-green);
+  }
+</style>

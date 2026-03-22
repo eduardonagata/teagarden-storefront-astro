@@ -1,0 +1,111 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+---
+
+<MainLayout title="Receitas" description="Receitas com chás, ervas e especiarias — doces, salgados e bebidas.">
+  <section class="page-section">
+    <h1 class="section-title">Receitas</h1>
+    <p class="section-text">
+      Descubra formas criativas de usar chás, ervas e especiarias na cozinha.
+      Das tradicionais bebidas quentes a sobremesas surpreendentes, nossas receitas
+      são pensadas para inspirar e acolher.
+    </p>
+  </section>
+
+  <nav class="category-nav">
+    <a href="#doces" class="category-link">Doces</a>
+    <a href="#salgados" class="category-link">Salgados</a>
+    <a href="#bebidas" class="category-link">Bebidas</a>
+  </nav>
+
+  <section id="bebidas" class="subsection">
+    <h2 class="subsection-title">Bebidas</h2>
+    <article class="recipe-card">
+      <h3>Chai Latte Tradicional</h3>
+      <p class="section-text">
+        Aqueça 200ml de água e adicione uma colher de sopa do nosso Blend Chai de Especiarias.
+        Deixe em infusão por 4 minutos. Aqueça 100ml de leite (ou bebida vegetal), espume
+        e despeje sobre o chá coado. Adoce a gosto com mel ou açúcar mascavo.
+      </p>
+    </article>
+  </section>
+
+  <section id="doces" class="subsection">
+    <h2 class="subsection-title">Doces</h2>
+    <article class="recipe-card">
+      <h3>Bolo de Matcha</h3>
+      <p class="section-text">
+        Incorpore 2 colheres de chá de Matcha Grau Cerimonial à sua receita favorita de bolo.
+        O matcha adiciona cor vibrante e sabor sutil, combinando especialmente bem com
+        chocolate branco e creme de leite.
+      </p>
+    </article>
+  </section>
+
+  <section id="salgados" class="subsection">
+    <h2 class="subsection-title">Salgados</h2>
+    <p class="section-text" style="text-align: center; padding: 40px 0;">
+      Novas receitas em breve.
+    </p>
+  </section>
+</MainLayout>
+
+<style>
+  .page-section {
+    padding: 40px 0 20px;
+  }
+
+  .category-nav {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 16px 0 30px;
+    border-bottom: 1px solid var(--color-border);
+    margin-bottom: 30px;
+  }
+
+  .category-link {
+    padding: 8px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    font-family: var(--font-primary);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-deep-purple);
+    transition: all var(--transition-default);
+  }
+
+  .category-link:hover {
+    background-color: var(--color-deep-purple);
+    color: var(--color-white);
+    border-color: var(--color-deep-purple);
+  }
+
+  .subsection {
+    padding: 30px 0;
+  }
+
+  .subsection-title {
+    font-family: var(--font-primary);
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--color-heading);
+    margin-bottom: 1rem;
+  }
+
+  .recipe-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xs);
+    padding: 24px;
+    margin-bottom: 16px;
+  }
+
+  .recipe-card h3 {
+    font-family: var(--font-primary);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-heading);
+    margin: 0 0 12px;
+  }
+</style>

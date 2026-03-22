@@ -1,0 +1,40 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+---
+
+<MainLayout title="Chá Oolong" description="Chás oolong semi-oxidados — o melhor dos dois mundos.">
+  <section class="page-section">
+    <h1 class="section-title">Chá Oolong</h1>
+    <p class="section-text">
+      O oolong ocupa o meio do espectro entre o chá verde e o preto. Parcialmente oxidado,
+      oferece uma complexidade aromática fascinante — de notas florais e cremosas a
+      toques tostados e frutados. Cada infusão revela novas camadas de sabor.
+    </p>
+  </section>
+
+  <div class="product-grid">
+    <p class="section-text" style="text-align: center; width: 100%; padding: 40px 0;">
+      Novos produtos em breve.
+    </p>
+  </div>
+
+  <a href="/chas" class="back-link">&larr; Todos os chás</a>
+</MainLayout>
+
+<style>
+  .page-section {
+    padding: 40px 0 30px;
+  }
+
+  .back-link {
+    display: inline-block;
+    margin: 30px 0;
+    color: var(--color-plum);
+    font-size: 0.875rem;
+    transition: color var(--transition-default);
+  }
+
+  .back-link:hover {
+    color: var(--color-sage-green);
+  }
+</style>

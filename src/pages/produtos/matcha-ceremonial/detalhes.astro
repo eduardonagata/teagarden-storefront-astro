@@ -1,0 +1,114 @@
+---
+import MainLayout from '../../../layouts/MainLayout.astro';
+---
+
+<MainLayout title="Matcha Grau Cerimonial">
+  <article class="product-detail">
+    <div class="product-hero">
+      <img src="/images/tea-garden-001.webp" alt="Matcha Grau Cerimonial" />
+    </div>
+    <div class="product-info">
+      <h1 class="section-title">Matcha Grau Cerimonial</h1>
+      <p class="product-price">R$ 89,90</p>
+      <p class="section-text">
+        Matcha premium cultivado em Uji, Kyoto — a região mais tradicional para produção de matcha no Japão.
+        As folhas de tencha são sombreadas por 20 dias antes da colheita, moídas lentamente em pedra de granito,
+        resultando em um pó de cor verde vibrante com sabor umami intenso e cremoso.
+        Adequado tanto para a cerimônia do chá quanto para o preparo diário.
+      </p>
+      <div class="product-details-grid">
+        <div class="detail-item">
+          <strong>Origem:</strong> Uji, Kyoto, Japão
+        </div>
+        <div class="detail-item">
+          <strong>Tipo:</strong> Matcha (Chá Verde em pó)
+        </div>
+        <div class="detail-item">
+          <strong>Temperatura:</strong> 70-80°C
+        </div>
+        <div class="detail-item">
+          <strong>Preparo:</strong> Chasen (batedor de bambu)
+        </div>
+        <div class="detail-item">
+          <strong>Peso:</strong> 30g
+        </div>
+      </div>
+      <a href="/chas/verde" class="back-link">&larr; Voltar para Chás Verdes</a>
+    </div>
+  </article>
+</MainLayout>
+
+<style>
+  .product-detail {
+    display: flex;
+    gap: 40px;
+    padding: 40px 0;
+  }
+
+  .product-hero {
+    flex: 0 0 400px;
+  }
+
+  .product-hero img {
+    width: 100%;
+    border-radius: 2px;
+    object-fit: cover;
+  }
+
+  .product-info {
+    flex: 1;
+  }
+
+  .product-price {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-dark-purple);
+    margin: 0 0 1.5rem;
+  }
+
+  .product-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: var(--color-bg-light);
+    border-radius: var(--radius-xs);
+  }
+
+  .detail-item {
+    font-size: 0.875rem;
+    color: var(--color-body);
+  }
+
+  .detail-item strong {
+    color: var(--color-heading);
+  }
+
+  .back-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--color-plum);
+    font-size: 0.875rem;
+    transition: color var(--transition-default);
+  }
+
+  .back-link:hover {
+    color: var(--color-sage-green);
+  }
+
+  @media (max-width: 768px) {
+    .product-detail {
+      flex-direction: column;
+      padding: 20px 0;
+    }
+
+    .product-hero {
+      flex: none;
+    }
+
+    .product-details-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

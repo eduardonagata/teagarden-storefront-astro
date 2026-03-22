@@ -1,0 +1,41 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import ChaVerdeSenchaCard from '../produtos/cha-verde-sencha/_Card';
+import MatchaCeremonialCard from '../produtos/matcha-ceremonial/_Card';
+---
+
+<MainLayout title="Chá Verde" description="Chás verdes selecionados — Sencha, Matcha e mais.">
+  <section class="page-section">
+    <h1 class="section-title">Chá Verde</h1>
+    <p class="section-text">
+      Os chás verdes são minimamente oxidados, preservando cor, frescor e um perfil de sabor
+      que vai do vegetal ao adocicado. Ricos em catequinas e L-teanina, são apreciados tanto
+      pelo sabor quanto pelos benefícios à saúde.
+    </p>
+  </section>
+
+  <div class="product-grid">
+    <ChaVerdeSenchaCard client:visible />
+    <MatchaCeremonialCard client:visible />
+  </div>
+
+  <a href="/chas" class="back-link">&larr; Todos os chás</a>
+</MainLayout>
+
+<style>
+  .page-section {
+    padding: 40px 0 30px;
+  }
+
+  .back-link {
+    display: inline-block;
+    margin: 30px 0;
+    color: var(--color-plum);
+    font-size: 0.875rem;
+    transition: color var(--transition-default);
+  }
+
+  .back-link:hover {
+    color: var(--color-sage-green);
+  }
+</style>

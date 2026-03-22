@@ -1,0 +1,184 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+/* ===== Design Tokens ===== */
+:root {
+  /* Brand Colors */
+  --color-deep-purple: #2C1D37;
+  --color-sage-green: #718336;
+  --color-plum: #6c4787;
+  --color-dark-purple: #502c6c;
+  --color-heading: #100915;
+  --color-body: #301a41;
+  --color-dark-green: #09450a;
+
+  /* Neutrals */
+  --color-white: #ffffff;
+  --color-bg-light: #f7f8fa;
+  --color-border: #e0e0e0;
+  --color-black: #080808;
+
+  /* Shadows */
+  --shadow-card: 0 1px 3px rgba(128, 128, 128, 0.1), 0 1px 2px rgba(128, 128, 128, 0.15);
+  --shadow-card-hover: 0 4px 20px rgba(48, 26, 65, 0.1), 0 1px 3px rgba(48, 26, 65, 0.07);
+  --shadow-sm: 0px 2px 1px -1px rgba(0,0,0,0.2), 0px 1px 1px 0px rgba(0,0,0,0.14), 0px 1px 3px 0px rgba(0,0,0,0.12);
+  --shadow-md: 0px 3px 1px -2px rgba(0,0,0,0.2), 0px 2px 2px 0px rgba(0,0,0,0.14), 0px 1px 5px 0px rgba(0,0,0,0.12);
+
+  /* Border Radius */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-card: 2px;
+
+  /* Typography */
+  --font-primary: 'Montserrat', sans-serif;
+  --font-secondary: 'Open Sans', sans-serif;
+  --font-size-base: 1rem;
+  --font-size-sm: 0.875rem;
+  --font-size-xs: 0.675em;
+  --font-size-h1: 2rem;
+  --font-size-h2: 1.4rem;
+  --line-height: 1.6;
+
+  /* Layout */
+  --max-width: 1400px;
+  --content-padding-x: 30px;
+  --content-margin-x: 110px;
+
+  /* Transitions */
+  --transition-default: 0.3s ease;
+}
+
+/* ===== Reset & Base ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: var(--font-size-base);
+  font-style: normal;
+  line-height: var(--line-height);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  background-image: url('/bg-images/istockphoto-516987718-1024x1024.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  color: var(--color-body);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul, ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== Utilities ===== */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/* ===== Layout Shell ===== */
+.site-shell {
+  max-width: var(--max-width);
+  margin: 0 auto 20px;
+  padding-top: 30px;
+  border-left: 1px solid var(--color-border);
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  border-bottom-left-radius: var(--radius-xs);
+  border-bottom-right-radius: var(--radius-xs);
+  background-color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 50px);
+}
+
+.site-content {
+  flex: 1;
+  margin: 0 var(--content-margin-x);
+  padding: 0 var(--content-padding-x);
+}
+
+/* ===== Section Title ===== */
+.section-title {
+  font-family: var(--font-primary);
+  font-size: var(--font-size-h1);
+  font-weight: 600;
+  line-height: var(--line-height);
+  color: var(--color-heading);
+  margin-bottom: 1rem;
+}
+
+.section-text {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: var(--font-size-base);
+  line-height: var(--line-height);
+  color: var(--color-body);
+}
+
+/* ===== Product Grid ===== */
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1024px) {
+  .site-content {
+    margin: 0 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .site-shell {
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    padding-top: 0;
+  }
+
+  .site-content {
+    margin: 0 16px;
+    padding: 0 8px;
+  }
+
+  :root {
+    --content-margin-x: 16px;
+    --content-padding-x: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-content {
+    margin: 0 8px;
+    padding: 0 4px;
+  }
+}
